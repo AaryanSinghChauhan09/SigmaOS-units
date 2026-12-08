@@ -98,11 +98,8 @@ fn run(args: &[String]) -> Result<(), String> {
             let q = args
                 .get(1)
                 .ok_or("search requires a unit or dimension name")?;
-            if let Some(d) = dim_from(q) {
-                return run(&["list".into(), q.clone()]).or_else(|_| {
-                    let _ = d;
-                    Err(format!("no units in dimension {q}"))
-                });
+            if dim_from(q).is_some() {
+                return run(&["list".into(), q.clone()]);
             }
             let norm = q.trim().to_lowercase();
             for u in units() {
