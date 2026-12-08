@@ -1,0 +1,18 @@
+[package]
+name = "SigmaOS-units"
+version = "0.1.0"
+edition = "2021"
+license = "GPL-3.0-or-later"
+description = "Physical unit conversion (GNU units-inspired): length, mass, temperature, data, time, speed, pressure, energy"
+
+[lib]
+name = "sigmaos_units"
+path = "src/lib.rs"
+
+[[bin]]
+name = "sigmaos-units"
+path = "src/main.rs"
+
+[dependencies]
+
+[workspace]

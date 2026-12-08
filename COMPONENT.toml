@@ -1,0 +1,16 @@
+[component]
+name = "SigmaOS-units"
+tier = 3
+stability = "beta"
+language = "rust"
+description = "Physical unit conversion (GNU units-inspired): length, mass, temperature, data, time, speed, pressure, energy"
+upstream = []
+
+[contract]
+provides = ["sigmaos-units", "unit-conversion"]
+depends_on = []
+
+[maturity]
+status = "Implemented"
+test_evidence = "cargo test"
+next_milestone = "runtime integration"
