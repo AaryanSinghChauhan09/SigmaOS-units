@@ -70,6 +70,9 @@ fn main() -> ExitCode {
     if args.is_empty() || args.iter().any(|a| a == "--help" || a == "-h") {
         help();
     }
+    if !matches!(args[0].as_str(), "list" | "search" | "convert") && args.len() < 3 {
+        usage();
+    }
     let result = run(&args);
     match result {
         Ok(()) => ExitCode::SUCCESS,
