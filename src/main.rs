@@ -18,17 +18,22 @@ use std::process::ExitCode;
 
 use sigmaos_units::{convert, lookup, parse_quantity, units, Dimension, UnitError};
 
-fn usage() -> ! {
-    eprintln!(
-        "usage: sigmaos-units <value> <from> <to>\n\
+const USAGE: &str = "usage: sigmaos-units <value> <from> <to>\n\
          \x20      sigmaos-units convert <value> <from> <to>\n\
          \x20      sigmaos-units list [dimension]\n\
          \x20      sigmaos-units search <unit-or-dimension>\n\
          \n\
          supported dimensions: length mass temperature data time speed\n\
-         \x20pressure energy angle"
-    );
+         \x20pressure energy angle";
+
+fn usage() -> ! {
+    eprintln!("{USAGE}");
     std::process::exit(2);
+}
+
+fn help() -> ! {
+    println!("{USAGE}");
+    std::process::exit(0);
 }
 
 fn fail(e: impl std::fmt::Display) -> ExitCode {
@@ -63,7 +68,7 @@ fn fmt_num(v: f64) -> String {
 fn main() -> ExitCode {
     let args: Vec<String> = env::args().skip(1).collect();
     if args.is_empty() || args.iter().any(|a| a == "--help" || a == "-h") {
-        usage();
+        help();
     }
     let result = run(&args);
     match result {
