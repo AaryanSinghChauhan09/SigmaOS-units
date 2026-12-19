@@ -1,6 +1,6 @@
 ---
 name: sigmaos-units-maintenance
-description: Maintain SigmaOS-units (system): Physical unit conversion (GNU units-inspired): length, mass, temperature, data, time, speed, pressure, energy
+description: "Maintain SigmaOS-units (system): Physical unit conversion (GNU units-inspired): length, mass, temperature, data, time, speed, pressure, energy"
 ---
 
 # SigmaOS-units Maintenance & Parity Skill
