@@ -4,7 +4,7 @@ Physical unit conversion (GNU units-inspired): length, mass, temperature, data, 
 
 ## Overview
 
-`SigmaOS-units` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-units` — Physical unit conversion (GNU units-inspired): length, mass, temperature, data, time, speed, pressure, energy. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
