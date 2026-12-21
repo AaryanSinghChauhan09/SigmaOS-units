@@ -1,12 +1,13 @@
 # Changelog
 
-All notable changes to `SigmaOS-units` are documented in this file.
+## Unreleased
 
-The format is based on Keep a Changelog, and this project adheres to
-Semantic Versioning for its component contract.
+### Fixed
 
-## [Unreleased]
+- route arg errors to usage(), --help to help() (2026-12-15, `8409bff`)
+- --help prints usage to stdout and exits 0 (2026-12-15, `d9b25cd`)
 
-### Added
+### Changed
 
-- Initial SigmaOS component implementation: Physical unit conversion (GNU units-inspired): length, mass, temperature, data, time, speed, pressure, energy.
+- Initial component: SigmaOS-units (2026-12-08, `aeaaa8e`)
+- Initial component: SigmaOS-units (2026-12-08, `86382ab`)
