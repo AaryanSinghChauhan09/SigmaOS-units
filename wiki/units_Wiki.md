@@ -6,7 +6,7 @@ Physical unit conversion (GNU units-inspired): length, mass, temperature, data, 
 
 SigmaOS-units is a SigmaOS component. **Language:** rust · **Tier:** 3 · **Stability:** beta
 
-**Provides:** `sigmaos-units` `unit-conversion`
+**Provides:** `sigmaos-units`, `unit-conversion`
 
 **Depends on:** (none)
 
