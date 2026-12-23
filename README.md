@@ -3,7 +3,7 @@
 - **Description:** Physical unit conversion (GNU units-inspired): length, mass, temperature, data, time, speed, pressure, energy
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~802 non-empty LOC
-- **Tests:** none detected
+- **Tests:** inline/unit tests detected
 - **Provides:** `sigmaos-units`, `unit-conversion`
 
 ## CLI
